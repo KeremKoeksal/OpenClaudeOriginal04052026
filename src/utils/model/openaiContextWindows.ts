@@ -246,6 +246,16 @@ const OPENAI_CONTEXT_WINDOWS: Record<string, number> = {
   'grok-4':                 2_000_000,
   'grok-3':                   131_072,
 
+  // Spark (iFlytek 星火) — values from Spark official docs
+  'generalv4.0':              128_000,
+  'generalv4':                128_000,
+  'generalv3.5':               32_768,
+  'general':                   32_768,
+  'pro-128k':                 128_000,
+  'lite':                     32_768,
+  'max-32k':                   32_768,
+  '4.0Ultra':                 128_000,
+
   // Moonshot AI direct API (api.moonshot.ai/v1). Values from Moonshot's
   // published model card — all K2 tier share 256K context. Prefix matching
   // in lookupByKey catches variants like "kimi-k2.6-preview".
@@ -449,6 +459,16 @@ const OPENAI_MAX_OUTPUT_TOKENS: Record<string, number> = {
   // xAI Grok
   'grok-4':                    32_768,
   'grok-3':                    32_768,
+
+  // Spark (iFlytek 星火)
+  'generalv4.0':               8_192,
+  'generalv4':                 8_192,
+  'generalv3.5':               8_192,
+  'general':                   8_192,
+  'pro-128k':                  8_192,
+  'lite':                      4_096,
+  'max-32k':                   8_192,
+  '4.0Ultra':                  8_192,
 
   // Moonshot AI direct API
   'kimi-for-coding':           32_768,
